@@ -1,0 +1,12 @@
+# Секреты
+client/.env
+
+# Локальная база с историей сообщений и клиентами
+client/state.db
+
+# Python
+client/venv/
+__pycache__/
+
+# Node
+worker/node_modules/

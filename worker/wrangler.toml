@@ -1,0 +1,11 @@
+name = "telegram-buffer"
+main = "src/index.ts"
+compatibility_date = "2025-12-01"
+
+# KV namespace для хранения апдейтов.
+# Создай namespace командой:
+#   wrangler kv namespace create UPDATES
+# и вставь полученный id ниже.
+[[kv_namespaces]]
+binding = "UPDATES"
+id = "8757bb10ab514e0181c7ada49bc6cd4f"
